@@ -1,0 +1,71 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "i24-realtime-emg-measurement"
+version = "0.1.0"
+description = "A Python library for real-time EMG acquisition, signal processing, streaming, and visualization using the HASOMED I24 measurement device."
+requires-python = ">=3.10"
+
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+keywords = [
+    "EMG",
+    "electromyography",
+    "real-time",
+    "signal-processing",
+    "HASOMED",
+    "I24",
+    "biomedical-engineering",
+]
+
+
+[project.optional-dependencies]
+
+# Physical I24 hardware communication
+hardware = [
+    "science-mode-4>=0.0.23",
+]
+
+# Real-time signal visualization
+visualization = [
+    "pyqtgraph>=0.13",
+    "PySide6>=6.5",
+]
+
+# Testing and development tools
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+
+[tool.setuptools]
+
+package-dir = {"" = "src"}
+
+
+[tool.setuptools.packages.find]
+
+where = ["src"]
+
+include = [
+    "i24_realtime_emg_measurement*",
+]
+
+
+[tool.pytest.ini_options]
+
+testpaths = ["tests"]
+
+asyncio_mode = "auto"
+
+addopts = [
+    "-ra",
+]

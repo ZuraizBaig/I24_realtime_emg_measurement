@@ -1,0 +1,77 @@
+
+# ==========================================
+# Python cache and compiled files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Python packaging and build artifacts
+# ==========================================
+*.egg
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# ==========================================
+# Virtual environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Testing and coverage
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# IDE and editor files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+*.tmp
+*.bak
+
+# ==========================================
+# Local environment and credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Local EMG recordings and diagnostics
+# ==========================================
+/recordings/
+/logs/
+/data/raw/
+
+
+## Python packaging and build artifacts
+*.egg
+*.egg-info/
+build/
+dist/
